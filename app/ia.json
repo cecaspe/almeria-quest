@@ -1,0 +1,1153 @@
+[
+{
+"id": "ai-chele",
+"name": "Bar Chele",
+"addr": "Almería",
+"lat": 36.8352832,
+"lng": -2.4584282,
+"tags": [
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Directo al Paladar",
+"url": "https://www.directoalpaladar.com/viajes/donde-comer-almeria-bien-barato-que-bares-restaurantes-comida-tipica-probar"
+},
+"lines": [
+"Lo saqué de Directo al Paladar.",
+"Directo al Paladar lo pone entre los mejores bares de pescado del centro."
+]
+},
+{
+"id": "ai-el-bombon",
+"name": "El Bombón",
+"addr": "Almería",
+"lat": 36.8428857,
+"lng": -2.4637846,
+"tags": [
+"comer/pescado",
+"comer/taberna"
+],
+"note": "",
+"src": {
+"name": "Directo al Paladar",
+"url": "https://www.directoalpaladar.com/viajes/donde-comer-almeria-bien-barato-que-bares-restaurantes-comida-tipica-probar"
+},
+"lines": [
+"Lo saqué de Directo al Paladar.",
+"Pescaíto frito, bacalao frito y cerdo al ajo, según Directo al Paladar."
+]
+},
+{
+"id": "ai-hogar-isleta",
+"name": "Bar del Hogar del Jubilado (La Isleta)",
+"addr": "La Isleta del Moro",
+"lat": 36.813889,
+"lng": -2.051389,
+"tags": [
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Foro Los Viajeros",
+"url": "https://www.losviajeros.com/foros.php?p=1764576"
+},
+"lines": [
+"Lo saqué de Foro Los Viajeros.",
+"Un viajero dice que aquí se come muy buen pescado y barato."
+]
+},
+{
+"id": "ai-el-faro-cabo",
+"name": "Restaurante El Faro (Cabo de Gata)",
+"addr": "San Miguel de Cabo de Gata",
+"lat": 36.7243313,
+"lng": -2.1924769,
+"tags": [
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Foro Los Viajeros",
+"url": "https://www.losviajeros.com/foros.php?p=1764576"
+},
+"lines": [
+"Lo saqué de Foro Los Viajeros.",
+"En el foro lo recomiendan para pescado fresco, de 2012 a 2022."
+]
+},
+{
+"id": "ai-el-posito",
+"name": "El Pósito San José",
+"addr": "San José",
+"lat": 36.7565,
+"lng": -2.1179,
+"tags": [
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Tribuna Viajera",
+"url": "https://tribunaviajera.com/2026/11/25/gastronomia/rutas/donde-comer-en-san-jose-almeria-6-sitios-de-arroz-pescado-y-tapa-16169/"
+},
+"lines": [
+"Lo saqué de Tribuna Viajera.",
+"Tribuna Viajera destaca su pescado a la sal."
+]
+},
+{
+"id": "ai-romeral",
+"name": "Marisquería Romeral",
+"addr": "Almería",
+"lat": 36.8440838,
+"lng": -2.4361754,
+"tags": [
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Foro Los Viajeros",
+"url": "https://www.losviajeros.com/foros.php?p=1764576"
+},
+"lines": [
+"Lo saqué de Foro Los Viajeros.",
+"Sale en el foro como sitio de marisco y pescado."
+]
+},
+{
+"id": "ai-taberna-nuestra-tierra",
+"name": "Taberna Nuestra Tierra",
+"addr": "Almería",
+"lat": 36.8408876,
+"lng": -2.4668246,
+"tags": [
+"comer/taberna"
+],
+"note": "",
+"src": {
+"name": "Viajeros Callejeros",
+"url": "https://www.viajeroscallejeros.com/donde-comer-en-almeria/"
+},
+"lines": [
+"Lo saqué de Viajeros Callejeros.",
+"Favorita de locales y visitantes; croquetas a 1,50 €."
+]
+},
+{
+"id": "ai-jovellanos-16",
+"name": "Jovellanos 16",
+"addr": "Almería",
+"lat": 36.8408859,
+"lng": -2.46673,
+"tags": [
+"comer/taberna"
+],
+"note": "",
+"src": {
+"name": "Viajeros Callejeros",
+"url": "https://www.viajeroscallejeros.com/donde-comer-en-almeria/"
+},
+"lines": [
+"Lo saqué de Viajeros Callejeros.",
+"Cocina tradicional con técnica moderna en la calle de las tapas."
+]
+},
+{
+"id": "ai-el-andaluz",
+"name": "Taberna El Andaluz",
+"addr": "Almería",
+"lat": 36.855209,
+"lng": -2.4448528,
+"tags": [
+"comer/taberna",
+"comer/carne"
+],
+"note": "",
+"src": {
+"name": "Matador Network",
+"url": "https://matadornetwork.com/es/donde-comer-en-almeria/"
+},
+"lines": [
+"Lo saqué de Matador Network.",
+"Desde 1950 con carnes a la brasa y tapas almerienses."
+]
+},
+{
+"id": "ai-kiosco-18-julio",
+"name": "Kiosco 18 de Julio",
+"addr": "Almería",
+"lat": 36.841598,
+"lng": -2.4586495,
+"tags": [
+"comer/taberna"
+],
+"note": "",
+"src": {
+"name": "Viajeros Callejeros",
+"url": "https://www.viajeroscallejeros.com/donde-comer-en-almeria/"
+},
+"lines": [
+"Lo saqué de Viajeros Callejeros.",
+"Kiosco de 1961 con terraza enorme en la plaza de la Concordia."
+]
+},
+{
+"id": "ai-luis-marin",
+"name": "Kiosko Luis Marín",
+"addr": "Almería",
+"lat": 36.8412238,
+"lng": -2.4495362,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/kiosko-luis-marin_132872/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Las reseñas dicen que son los mejores churros de Almería."
+]
+},
+{
+"id": "ai-roypa",
+"name": "Cafetería Roypa",
+"addr": "Almería",
+"lat": 36.8397265,
+"lng": -2.4492759,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/restaurante-cafeteria-roypa_101811/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Churros y tostadas; recomiendan la de cuatro quesos."
+]
+},
+{
+"id": "ai-barea",
+"name": "Café Bar Barea",
+"addr": "Almería",
+"lat": 36.8422026,
+"lng": -2.4630998,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/cafe-bar-barea_83162/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Variedad de tostadas y terraza. Ojo: dicen que cierra los domingos."
+]
+},
+{
+"id": "ai-dayamon",
+"name": "Cafetería Dayamon",
+"addr": "Almería",
+"lat": 36.851834,
+"lng": -2.4461169,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/dayamon_116830/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Muchas tostadas y buena relación calidad-precio."
+]
+},
+{
+"id": "ai-stylo",
+"name": "Stylo Café",
+"addr": "Almería",
+"lat": 36.8419153,
+"lng": -2.4623227,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/stylo-cafe_240424/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Una reseña dice: las mejores tostadas de Almería al mejor precio."
+]
+},
+{
+"id": "ai-torre-marcelo",
+"name": "Pastelería Torre Marcelo",
+"addr": "Níjar",
+"lat": 36.8130373,
+"lng": -2.233391,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/cafeteria-pasteleria-torre-marcelo_188108/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Destacan el mollete del desayuno."
+]
+},
+{
+"id": "ai-oban-bay",
+"name": "Oban Bay Café",
+"addr": "Retamar",
+"lat": 36.850248,
+"lng": -2.3101166,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/oban-bay-cafe_104767/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Mucha clientela local y churros los fines de semana."
+]
+},
+{
+"id": "ai-colon",
+"name": "Cafetería Colón",
+"addr": "Almería",
+"lat": 36.8378895,
+"lng": -2.4640397,
+"tags": [
+"comer/desayuno"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/cafeteria-colon-3_74713/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"De toda la vida para chocolate con churros."
+]
+},
+{
+"id": "ai-la-lonja",
+"name": "Arrocería La Lonja",
+"addr": "Almería",
+"lat": 36.8351211,
+"lng": -2.4832158,
+"tags": [
+"comer/arroz"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/restaurante-arroceria-la-lonja_106968/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Arroz caldoso con pescado de roca; mejor reservar."
+]
+},
+{
+"id": "ai-mirador-sj",
+"name": "El Mirador de San José",
+"addr": "San José",
+"lat": 36.7619796,
+"lng": -2.109435,
+"tags": [
+"comer/arroz"
+],
+"note": "",
+"src": {
+"name": "Tribuna Viajera",
+"url": "https://tribunaviajera.com/2026/11/25/gastronomia/rutas/donde-comer-en-san-jose-almeria-6-sitios-de-arroz-pescado-y-tapa-16169/"
+},
+"lines": [
+"Lo saqué de Tribuna Viajera.",
+"Arroz con vistas; el caldoso de bogavante es la estrella."
+]
+},
+{
+"id": "ai-la-ola",
+"name": "La Ola (La Isleta del Moro)",
+"addr": "La Isleta del Moro",
+"lat": 36.8143218,
+"lng": -2.0511282,
+"tags": [
+"comer/arroz",
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Viajeros Callejeros",
+"url": "https://www.viajeroscallejeros.com/donde-comer-en-el-cabo-de-gata/"
+},
+"lines": [
+"Lo saqué de Viajeros Callejeros.",
+"Recomiendan su arroz con bogavante."
+]
+},
+{
+"id": "ai-4-nudos",
+"name": "4 Nudos",
+"addr": "San José",
+"lat": 36.762886,
+"lng": -2.1021009,
+"tags": [
+"comer/restaurante",
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Foro Los Viajeros",
+"url": "https://www.losviajeros.com/foros.php?p=1764576"
+},
+"lines": [
+"Lo saqué de Foro Los Viajeros.",
+"En el foro es de los más conocidos de San José."
+]
+},
+{
+"id": "ai-la-gruta",
+"name": "La Gruta",
+"addr": "Almería",
+"lat": 36.8264008,
+"lng": -2.5117697,
+"tags": [
+"comer/carne"
+],
+"note": "",
+"src": {
+"name": "Matador Network",
+"url": "https://matadornetwork.com/es/donde-comer-en-almeria/"
+},
+"lines": [
+"Lo saqué de Matador Network.",
+"De los más conocidos de Almería, famoso por sus carnes a la brasa."
+]
+},
+{
+"id": "ai-la-consentida",
+"name": "La Consentida",
+"addr": "Almería",
+"lat": 36.838676,
+"lng": -2.4652387,
+"tags": [
+"comer/carne",
+"copas/coctel"
+],
+"note": "",
+"src": {
+"name": "Salir.com",
+"url": "https://www.salir.com/sitios-de-tardeo-en-almeria-art-4185.html"
+},
+"lines": [
+"Lo saqué de Salir.com.",
+"Brasería con tardeo en la plaza Antonio González Egea."
+]
+},
+{
+"id": "ai-taller-sabores",
+"name": "Taller de Sabores",
+"addr": "Huércal de Almería",
+"lat": 36.8712839,
+"lng": -2.4445065,
+"tags": [
+"comer/carne"
+],
+"note": "",
+"src": {
+"name": "Reseñas en GastroRanking",
+"url": "https://gastroranking.es/r/taller-de-sabores-asador-a-la-brasa_241791/"
+},
+"lines": [
+"Lo saqué de Reseñas en GastroRanking.",
+"Las reseñas hablan bien de sus carnes a la brasa."
+]
+},
+{
+"id": "ai-la-chumbera",
+"name": "Asador La Chumbera",
+"addr": "Níjar",
+"lat": 36.9392559,
+"lng": -1.9342507,
+"tags": [
+"comer/carne"
+],
+"note": "",
+"src": {
+"name": "Guía Repsol",
+"url": "https://www.guiarepsol.com/es/fichas/asador-la-chumbera-334910/"
+},
+"lines": [
+"Lo saqué de Guía Repsol.",
+"Brasa y producto de cercanía; recomendado en la Guía Repsol 2026."
+]
+},
+{
+"id": "ai-ajo-guindilla",
+"name": "Ajo y Guindilla",
+"addr": "Carboneras",
+"lat": 37.002981,
+"lng": -1.8903172,
+"tags": [
+"comer/carne"
+],
+"note": "",
+"src": {
+"name": "Reseñas de usuarios",
+"url": "https://gastroranking.es/restaurantes/asador/almeria/"
+},
+"lines": [
+"Lo saqué de Reseñas de usuarios.",
+"Una reseña le da un 10/10 a su brasa."
+]
+},
+{
+"id": "ai-tinta-negra",
+"name": "Asador Marino Tinta Negra",
+"addr": "Almería",
+"lat": 36.8408387,
+"lng": -2.4644938,
+"tags": [
+"comer/restaurante",
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Guía Michelin",
+"url": "https://guide.michelin.com/ar/es/andalucia/almeria/restaurante/asador-marino-tinta-negra"
+},
+"lines": [
+"Lo saqué de Guía Michelin.",
+"Antiguo asador reconvertido, ahora con pescados a la brasa. Está en la Guía Michelin."
+]
+},
+{
+"id": "ai-la-azotea",
+"name": "La Azotea (Hotel Catedral)",
+"addr": "Almería",
+"lat": 36.8384083,
+"lng": -2.4668314,
+"tags": [
+"copas/coctel"
+],
+"note": "",
+"src": {
+"name": "Salir.com",
+"url": "https://www.salir.com/la-azotea-almeria-neg-143063.html"
+},
+"lines": [
+"Lo saqué de Salir.com.",
+"Cócteles con vistas a la Catedral."
+]
+},
+{
+"id": "ai-chica-de-ayer",
+"name": "La Chica de Ayer",
+"addr": "Almería",
+"lat": 36.8388157,
+"lng": -2.4645513,
+"tags": [
+"copas/coctel"
+],
+"note": "",
+"src": {
+"name": "Barceló guía",
+"url": "https://www.barcelo.com/guia-turismo/es/espana/almeria/que-ver/donde-salir-en-almeria/"
+},
+"lines": [
+"Lo saqué de Barceló guía.",
+"Uno de los bares de copas más clásicos, en la calle San Pedro."
+]
+},
+{
+"id": "ai-la-clasica",
+"name": "La Clásica",
+"addr": "Almería",
+"lat": 36.837357,
+"lng": -2.4635392,
+"tags": [
+"copas/coctel"
+],
+"note": "",
+"src": {
+"name": "Salir.com",
+"url": "https://www.salir.com/sitios-de-tardeo-en-almeria-art-4185.html"
+},
+"lines": [
+"Lo saqué de Salir.com.",
+"Un referente para alargar la sobremesa con copas y música."
+]
+},
+{
+"id": "ai-moka",
+"name": "Moka San José",
+"addr": "San José",
+"lat": 36.7631435,
+"lng": -2.10909,
+"tags": [
+"copas/coctel"
+],
+"note": "",
+"src": {
+"name": "Reseñas en Wanderlog",
+"url": "https://wanderlog.com/place/details/3551102/moka-san-josé"
+},
+"lines": [
+"Lo saqué de Reseñas en Wanderlog.",
+"Terraza con ambiente y cócteles muy ricos, según las reseñas."
+]
+},
+{
+"id": "ai-neptuno",
+"name": "Neptuno Beach Club",
+"addr": "Mojácar",
+"lat": 37.1400299,
+"lng": -1.8282237,
+"tags": [
+"copas/beachclub",
+"comer/restaurante"
+],
+"note": "",
+"src": {
+"name": "Directo al Paladar",
+"url": "https://www.directoalpaladar.com/viajes/neptuno-alta-gastronomia-en-mojacar-playa"
+},
+"lines": [
+"Lo saqué de Directo al Paladar.",
+"Directo al Paladar lo llama alta gastronomía en Mojácar Playa."
+]
+},
+{
+"id": "ai-bocaray",
+"name": "Chiringuito Bocaray",
+"addr": "Garrucha",
+"lat": 37.1732585,
+"lng": -1.8230138,
+"tags": [
+"copas/beachclub",
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Guía Repsol",
+"url": "https://www.guiarepsol.com/es/soletes/chiringuitos-de-almeria/"
+},
+"lines": [
+"Lo saqué de Guía Repsol.",
+"Tiene un Solete Repsol; famoso por la gamba roja."
+]
+},
+{
+"id": "ai-el-chaman",
+"name": "El Chamán",
+"addr": "Los Escullos",
+"lat": 36.8038,
+"lng": -2.0627,
+"tags": [
+"copas/beachclub"
+],
+"note": "",
+"src": {
+"name": "Salir.com",
+"url": "https://www.salir.com/los-mejores-chiringuitos-en-cabo-de-gata-art-4154.html"
+},
+"lines": [
+"Lo saqué de Salir.com.",
+"Conciertos y DJ por la noche en verano."
+]
+},
+{
+"id": "ai-costamarga",
+"name": "Costamarga",
+"addr": "Agua Amarga",
+"lat": 36.9394046,
+"lng": -1.9336278,
+"tags": [
+"copas/beachclub"
+],
+"note": "",
+"src": {
+"name": "Guía Repsol",
+"url": "https://www.guiarepsol.com/es/soletes/chiringuitos-de-almeria/"
+},
+"lines": [
+"Lo saqué de Guía Repsol.",
+"Aparece en los Soletes Repsol de Almería."
+]
+},
+{
+"id": "ai-la-orilla",
+"name": "Chiringuito La Orilla",
+"addr": "Roquetas de Mar",
+"lat": 36.7731403,
+"lng": -2.6028371,
+"tags": [
+"copas/beachclub"
+],
+"note": "",
+"src": {
+"name": "Guía Repsol",
+"url": "https://www.guiarepsol.com/es/soletes/chiringuitos-de-almeria/"
+},
+"lines": [
+"Lo saqué de Guía Repsol.",
+"Seleccionado en los Soletes Repsol."
+]
+},
+{
+"id": "ai-cancun",
+"name": "Cancún Aguadulce",
+"addr": "Aguadulce",
+"lat": 36.8009846,
+"lng": -2.5787239,
+"tags": [
+"copas/beachclub"
+],
+"note": "",
+"src": {
+"name": "Guía Repsol",
+"url": "https://www.guiarepsol.com/es/soletes/chiringuitos-de-almeria/"
+},
+"lines": [
+"Lo saqué de Guía Repsol.",
+"Otro Solete Repsol, en Aguadulce."
+]
+},
+{
+"id": "ai-el-ancla",
+"name": "Chiringuito El Ancla",
+"addr": "Cabo de Gata",
+"lat": 36.7817465,
+"lng": -2.2422484,
+"tags": [
+"copas/beachclub",
+"comer/pescado"
+],
+"note": "",
+"src": {
+"name": "Salir.com",
+"url": "https://www.salir.com/los-mejores-chiringuitos-en-cabo-de-gata-art-4154.html"
+},
+"lines": [
+"Lo saqué de Salir.com.",
+"Entre los mejores chiringuitos del Cabo, según Salir.com."
+]
+},
+{
+"id": "ai-cala-plomo",
+"name": "Cala del Plomo",
+"addr": "Níjar",
+"lat": 36.9231922,
+"lng": -1.9546212,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "Minube",
+"url": "https://www.minube.com/tips/actualidad/las-10-mejores-playas-de-almeria"
+},
+"lines": [
+"Lo saqué de Minube.",
+"Cala tranquila y buena para hacer snorkel."
+]
+},
+{
+"id": "ai-cala-enmedio",
+"name": "Cala de Enmedio",
+"addr": "Agua Amarga",
+"lat": 36.9405732,
+"lng": -1.9341418,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "Viajeros Callejeros",
+"url": "https://www.viajeroscallejeros.com/?p=87242"
+},
+"lines": [
+"Lo saqué de Viajeros Callejeros.",
+"A unos 30 min a pie; buena con poniente, según El viaje de Sofi."
+]
+},
+{
+"id": "ai-cala-amarillos",
+"name": "Cala de los Amarillos",
+"addr": "Níjar",
+"lat": 36.7477737,
+"lng": -2.1150723,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "Blog de Civitatis",
+"url": "https://www.civitatis.com/blog/?p=22853"
+},
+"lines": [
+"Lo saqué de Blog de Civitatis.",
+"Uno de los secretos mejor guardados, pasado el Morrón de los Genoveses."
+]
+},
+{
+"id": "ai-cala-molata",
+"name": "Cala de la Molata",
+"addr": "Níjar",
+"lat": 36.8017,
+"lng": -2.0775,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "Hola.com",
+"url": "https://www.hola.com/viajes/20260801914117/cabo-de-gata-calas-casi-desconocidas-tranquilas/"
+},
+"lines": [
+"Lo saqué de Hola.com.",
+"Cala casi desconocida a la que se llega andando."
+]
+},
+{
+"id": "ai-cala-raja",
+"name": "Cala Rajá",
+"addr": "Cabo de Gata",
+"lat": 36.8790893,
+"lng": -2.0050718,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "Foro Los Viajeros",
+"url": "https://www.losviajeros.com/foros.php?p=4444381"
+},
+"lines": [
+"Lo saqué de Foro Los Viajeros.",
+"En el foro sale en las rutas en zodiac hacia las calas del Barronal."
+]
+},
+{
+"id": "ai-punta-entinas",
+"name": "Playa de Punta Entinas-Sabinar",
+"addr": "El Ejido",
+"lat": 36.6923309,
+"lng": -2.6934166,
+"tags": [
+"playa/playa"
+],
+"note": "",
+"src": {
+"name": "Minube",
+"url": "https://www.minube.com/tips/actualidad/los-rincones-mas-hermosos-de-la-naturaleza-almeriense"
+},
+"lines": [
+"Lo saqué de Minube.",
+"Paraje natural del Poniente, menos concurrido."
+]
+},
+{
+"id": "ai-media-luna",
+"name": "Cala de la Media Luna",
+"addr": "San José",
+"lat": 36.7313916,
+"lng": -2.1517248,
+"tags": [
+"playa/cala"
+],
+"note": "",
+"src": {
+"name": "El viaje de Sofi",
+"url": "https://www.elviajedesofi.com/playas-de-cabo-de-gata-las-7-magnificas-seleccion-de-imprescindibles/amp/"
+},
+"lines": [
+"Lo saqué de El viaje de Sofi.",
+"Resguardada cuando sopla levante."
+]
+},
+{
+"id": "ai-alfahuara",
+"name": "Pinar de la Alfahuara",
+"addr": "María (Sierra María-Los Vélez)",
+"lat": 37.7053597,
+"lng": -2.2419645,
+"tags": [
+"setas/niscalos"
+],
+"note": "Sendero SL-A 145; se entra desde María por la A-317.",
+"src": {
+"name": "Andalucía.org",
+"url": "https://www.andalucia.org/blog/post/temporada-de-setas-en-almeria-variedades-locales-donde-cuando-y-como-hacer-la-recolecta/"
+},
+"lines": [
+"Lo saqué de Andalucía.org.",
+"Andalucía.org lo da como sitio de níscalos en Sierra María."
+],
+"meteo": "ai-alfahuara"
+},
+{
+"id": "ai-la-muela",
+"name": "Pinar de La Muela",
+"addr": "Vélez-Blanco",
+"lat": 37.7147584,
+"lng": -2.037355,
+"tags": [
+"setas/niscalos"
+],
+"note": "",
+"src": {
+"name": "Andalucía.org",
+"url": "https://www.andalucia.org/blog/post/temporada-de-setas-en-almeria-variedades-locales-donde-cuando-y-como-hacer-la-recolecta/"
+},
+"lines": [
+"Lo saqué de Andalucía.org.",
+"Pinar en el límite con Murcia que cita Andalucía.org."
+],
+"meteo": "ai-la-muela"
+},
+{
+"id": "ai-tahal",
+"name": "Sendero circular de Tahal",
+"addr": "Tahal (Filabres)",
+"lat": 37.2280598,
+"lng": -2.2850515,
+"tags": [
+"setas/otras"
+],
+"note": "",
+"src": {
+"name": "Andalucía.org",
+"url": "https://www.andalucia.org/blog/post/temporada-de-setas-en-almeria-variedades-locales-donde-cuando-y-como-hacer-la-recolecta/"
+},
+"lines": [
+"Lo saqué de Andalucía.org.",
+"Sendero PR-A 121 entre almendros, carrascos y encinas."
+]
+},
+{
+"id": "ai-faro-rojo",
+"name": "Escollera del faro rojo (puerto pesquero)",
+"addr": "Almería",
+"lat": 36.835151,
+"lng": -2.481202,
+"tags": [
+"pesca/espigon"
+],
+"note": "Respeta las zonas prohibidas del puerto.",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Un forero dice que en el puerto solo se puede pescar aquí."
+]
+},
+{
+"id": "ai-espigones-paseo",
+"name": "Espigones del Paseo Marítimo",
+"addr": "Almería",
+"lat": 36.817417,
+"lng": -2.438638,
+"tags": [
+"pesca/espigon"
+],
+"note": "",
+"src": {
+"name": "La Voz de Almería",
+"url": "https://www.lavozdealmeria.com/almeria/242463/fiebre-calamar-vuelve-espigones-escolleras-almeria.html"
+},
+"lines": [
+"Lo saqué de La Voz de Almería.",
+"Llenos de pescadores en temporada de calamar."
+]
+},
+{
+"id": "ai-san-miguel-espigon",
+"name": "Espigón de San Miguel",
+"addr": "Almería",
+"lat": 36.827762,
+"lng": -2.45443,
+"tags": [
+"pesca/espigon"
+],
+"note": "",
+"src": {
+"name": "La Voz de Almería",
+"url": "https://www.lavozdealmeria.com/almeria/242463/fiebre-calamar-vuelve-espigones-escolleras-almeria.html"
+},
+"lines": [
+"Lo saqué de La Voz de Almería.",
+"Muy concurrido por pescadores, según La Voz."
+]
+},
+{
+"id": "ai-canarete",
+"name": "El Cañarete (antiguo Hotel La Parra)",
+"addr": "Almería",
+"lat": 36.817596,
+"lng": -2.550336,
+"tags": [
+"pesca/spinning"
+],
+"note": "",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Un forero dice que es buena zona de lubinas y espetones."
+]
+},
+{
+"id": "ai-retamar-pesca",
+"name": "Final del paseo de Retamar",
+"addr": "Retamar",
+"lat": 36.83121,
+"lng": -2.315118,
+"tags": [
+"pesca/spinning"
+],
+"note": "",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Según el foro salen dentones, palometones, jureles y lubinas."
+]
+},
+{
+"id": "ai-costacabana",
+"name": "Final del paseo de Costacabana",
+"addr": "Costacabana",
+"lat": 36.834823,
+"lng": -2.383788,
+"tags": [
+"pesca/spinning"
+],
+"note": "",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Un forero vio a 5 o 6 spinners aquí al amanecer."
+]
+},
+{
+"id": "ai-rambla-morales",
+"name": "Desembocadura de Rambla Morales",
+"addr": "Cabo de Gata",
+"lat": 36.794044,
+"lng": -2.260123,
+"tags": [
+"pesca/surfcasting"
+],
+"note": "Dentro del Parque Natural: comprueba la normativa.",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"El foro la cita para pescar lubinas."
+]
+},
+{
+"id": "ai-fabriquilla",
+"name": "La Fabriquilla",
+"addr": "Cabo de Gata",
+"lat": 36.738579,
+"lng": -2.208636,
+"tags": [
+"pesca/spinning"
+],
+"note": "Reserva Marina de Cabo de Gata: revisa qué zonas se pueden pescar.",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Recomendada en el foro; se puede pescar hasta El Corralete, bajo el faro."
+]
+},
+{
+"id": "ai-casa-verde",
+"name": "Punta Entinas · Casa Verde",
+"addr": "Almerimar",
+"lat": 36.688957,
+"lng": -2.689886,
+"tags": [
+"pesca/surfcasting"
+],
+"note": "",
+"src": {
+"name": "Comunidad Decathlon",
+"url": "https://comunidad.decathlon.es/surfcasting/consejos/la-pesca-de-la-dorada-en-almeria/5cc6db022c47353584827ed5"
+},
+"lines": [
+"Lo saqué de Comunidad Decathlon.",
+"Allí se hacían concursos de surfcasting; buena para la dorada."
+]
+},
+{
+"id": "ai-balerma",
+"name": "Playa de Balerma",
+"addr": "Balerma",
+"lat": 36.704722,
+"lng": -2.864352,
+"tags": [
+"pesca/surfcasting"
+],
+"note": "",
+"src": {
+"name": "Comunidad Decathlon",
+"url": "https://comunidad.decathlon.es/surfcasting/consejos/la-pesca-de-la-dorada-en-almeria/5cc6db022c47353584827ed5"
+},
+"lines": [
+"Lo saqué de Comunidad Decathlon.",
+"Una franja de rocas en la orilla muy buena para dorada y sargo."
+]
+},
+{
+"id": "ai-adra",
+"name": "Adra (escollera y costa)",
+"addr": "Adra",
+"lat": 36.7425,
+"lng": -3.0205,
+"tags": [
+"pesca/spinning"
+],
+"note": "",
+"src": {
+"name": "Foro Pesca Mediterráneo 2",
+"url": "https://www.pescamediterraneo2.com/foros/topic/55821-zona-spinning-desde-costa-almeria/"
+},
+"lines": [
+"Lo saqué de Foro Pesca Mediterráneo 2.",
+"Con levante un forero sacó bonito y bacoreta."
+]
+}
+]

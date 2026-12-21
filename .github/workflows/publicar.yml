@@ -1,0 +1,47 @@
+name: Publicar el mapa
+# Actualiza la previsión del tiempo y publica la carpeta app/ en GitHub Pages:
+# con cada cambio en main y todas las mañanas.
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Actualizar el tiempo
+        continue-on-error: true # si falla, se publica con la última previsión guardada
+        timeout-minutes: 15
+        run: |
+          pip install -q numpy eccodes cfgrib xarray
+          bash tools/actualizar.sh
+      - name: Despertar la base de datos
+        continue-on-error: true # el plan gratuito de Supabase se duerme si nadie lo usa en una semana
+        run: |
+          url=$(sed -n 's/.*supabaseUrl: *"\([^"]*\)".*/\1/p' app/config.js)
+          key=$(sed -n 's/.*supabaseKey: *"\([^"]*\)".*/\1/p' app/config.js)
+          if [ -n "$url" ]; then
+            curl -s -m 30 "$url/rest/v1/rpc/aq_leer" -H "apikey: $key" -H "Content-Type: application/json" -d '{"p_clave":"ping"}'
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: app
+      - id: web
+        uses: actions/deploy-pages@v5

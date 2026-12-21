@@ -1,0 +1,31 @@
+{
+ "jefe": {
+  "name": "Cumella",
+  "img": "anfitrion.webp",
+  "color": "#cf3f86",
+  "tag": "comida y copas",
+  "card": "La casa de Cumella · comida y copas"
+ },
+ "jero": {
+  "name": "Jero",
+  "img": "jero.webp",
+  "color": "#d9662a",
+  "tag": "buscador de níscalos",
+  "card": "El sitio secreto de Jero"
+ },
+ "edu": {
+  "name": "Edu",
+  "img": "edu.webp",
+  "color": "#6b8a3a",
+  "tag": "el de las listas",
+  "card": "Las listas de Edu",
+  "badge": false
+ },
+ "robot": {
+  "name": "Robi (IA)",
+  "img": "robot.webp",
+  "color": "#4f7fa6",
+  "tag": "recomendaciones de la IA",
+  "card": "Recomendación de la IA"
+ }
+}
