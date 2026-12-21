@@ -8,7 +8,7 @@ on:
     - cron: "23 4 * * *"
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write # solo para guardar la previsión de vez en cuando (ver último paso)
   pages: write
   id-token: write
 concurrency:
@@ -25,8 +25,15 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - name: Recuperar la última previsión publicada
+        continue-on-error: true # la primera vez todavía no hay web
+        run: |
+          web="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          for f in tiempo.json meteo/niscalos-bacares.json meteo/ai-alfahuara.json meteo/ai-la-muela.json; do
+            if curl -fsSL -m 60 "$web/$f" -o /tmp/f.json && python -m json.tool /tmp/f.json >/dev/null; then cp /tmp/f.json "app/$f"; fi
+          done
       - name: Actualizar el tiempo
-        continue-on-error: true # si falla, se publica con la última previsión guardada
+        continue-on-error: true # si falla, se publica con la previsión del día anterior
         timeout-minutes: 15
         run: |
           pip install -q numpy eccodes cfgrib xarray
@@ -45,3 +52,25 @@ jobs:
           path: app
       - id: web
         uses: actions/deploy-pages@v5
+      - name: Avisar si el tiempo se ha quedado viejo
+        # Si falla este paso, la web ya está publicada: sirve para que GitHub mande un correo.
+        run: |
+          python - <<'PY'
+          import json, sys, datetime as dt
+          u = json.load(open("app/tiempo.json"))["updated"]
+          h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(u.replace("Z", "+00:00"))).total_seconds() / 3600
+          print(f"Previsión de hace {h:.1f} horas")
+          sys.exit("::error::La previsión del tiempo lleva más de 36 horas sin actualizarse" if h > 36 else 0)
+          PY
+      - name: Guardar la previsión en el repositorio
+        # GitHub apaga las tareas diarias de un repositorio público tras 60 días sin cambios.
+        if: github.event_name != 'push'
+        run: |
+          dias=$(( ($(date +%s) - $(git log -1 --format=%ct)) / 86400 ))
+          echo "Último cambio hace $dias días"
+          if [ "$dias" -ge 40 ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add app/tiempo.json app/meteo
+            git commit -m "Actualizar la previsión guardada" && git push
+          fi

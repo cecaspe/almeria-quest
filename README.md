@@ -56,6 +56,8 @@ Y abre `http://localhost:8000`.
 | `tools/` | Scripts que generan los datos. `actualizar.sh` renueva la previsión; los demás necesitan descargas de OpenStreetMap que no están en el repositorio |
 | `.github/workflows/` | Publicación automática y tiempo diario |
 
-GitHub desactiva las tareas programadas de los repositorios públicos tras 60 días sin cambios: si el tiempo deja de actualizarse, vuelve a activarla en **Actions**.
+## La previsión del tiempo
+
+**Publicar el mapa** se ejecuta cada madrugada: descarga viento, lluvia, oleaje y datos de setas, y vuelve a publicar la web. Si un día fallan las descargas, se queda la previsión anterior; si pasa de 36 horas, la tarea sale en rojo y GitHub avisa por correo. Cada 40 días sin cambios guarda la previsión en el repositorio, para que GitHub no apague la tarea por inactividad. Se puede lanzar a mano en **Actions → Publicar el mapa → Run workflow**.
 
 Créditos y licencias en [LICENCIAS.md](LICENCIAS.md).
