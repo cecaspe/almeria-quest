@@ -1,5 +1,5 @@
 -- Almería Quest: base de datos compartida del grupo (Supabase / PostgreSQL)
--- 1) CAMBIA la clave de la línea de abajo (mínimo 8 caracteres).
+-- 1) CAMBIA la clave de la línea de abajo (mínimo 5 caracteres).
 -- 2) Pega TODO este fichero en Supabase → SQL Editor → Run.
 -- Se puede volver a ejecutar sin perder datos: solo actualiza la clave y las funciones.
 
@@ -8,8 +8,8 @@ create table if not exists public.aq_ajustes (id int primary key default 1 check
 do $$
 declare nueva text := 'CAMBIA-ESTA-CLAVE';
 begin
-  if nueva = 'CAMBIA-ESTA-CLAVE' or length(nueva) < 8 then
-    raise exception 'Cambia la clave del grupo (mínimo 8 caracteres) antes de ejecutar';
+  if nueva = 'CAMBIA-ESTA-CLAVE' or length(nueva) < 5 then
+    raise exception 'Cambia la clave del grupo (mínimo 5 caracteres) antes de ejecutar';
   end if;
   insert into public.aq_ajustes values (1, encode(sha256(convert_to(nueva, 'UTF8')), 'hex'))
   on conflict (id) do update set clave = excluded.clave;

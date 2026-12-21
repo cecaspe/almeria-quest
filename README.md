@@ -19,7 +19,7 @@ La web publicada la puede abrir cualquiera que tenga la dirección, aunque el re
 Sin este paso la app funciona, pero cada uno ve solo los spots de su propio móvil.
 
 1. Crea un proyecto gratuito en [supabase.com](https://supabase.com).
-2. Abre `supabase/instalar.sql`, cambia `CAMBIA-ESTA-CLAVE` por la clave de vuestro grupo (8 caracteres o más) y pégalo entero en **SQL Editor → Run**. No subas a GitHub el fichero con la clave puesta.
+2. Abre `supabase/instalar.sql`, cambia `CAMBIA-ESTA-CLAVE` por la clave de vuestro grupo (5 caracteres o más; cuanto más larga, más difícil de adivinar) y pégalo entero en **SQL Editor → Run**. No subas a GitHub el fichero con la clave puesta.
 3. En los ajustes de la API del proyecto, copia la **URL** (`https://….supabase.co`) y la clave **publishable** (o `anon`).
 4. Pégalas en `app/config.js` y sube el cambio. Esa clave puede ser pública. La `secret` o `service_role`, nunca.
 
